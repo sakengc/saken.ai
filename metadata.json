@@ -1,0 +1,6 @@
+{
+  "name": "Socrates Math - AI Socratic Tutor",
+  "description": "A Socratic AI Math Tutor for Algebra & Calculus that guides students step-by-step with probing questions instead of direct answers, featuring student chat log reviews and progress tracking for teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
